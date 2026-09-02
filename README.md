@@ -48,5 +48,14 @@ Como administrador, quiero agregar, modificar y eliminar servicios y productos, 
 10.	Gestión de usuarios	   
 Como administrador, quiero gestionar el acceso al sistema administrativo, para controlar quién puede modificar la información del sitio web.
 
+## Modelo entidad-relacion
+
 ![ diagrama ER](img/screen01.jpg "diagrama ER")
 
+## Modelo relacional
+
+![ diagramaE](img/screen.jpg "diagramaE")
+
+## Modelo fisico
+
+![ diagramaM](img/screen1.jpg "diagramaM")
