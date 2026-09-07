@@ -1,6 +1,6 @@
 # Plantamieto del problema 
 
-Méndez
+Méndez.
 Méndez es un local de barbería que: corta pelo, vende productos relacionados con el pelo. En el sitio web que voy a desarrollar quiero que en la pagina principal se vean todos los servicios que ofrecemos(una breve descripción), y agendar sitas. Y que de ahí se pase a cada apartado pero que ahi se describa claramente cada una. 
 
 ### Causas:
@@ -54,8 +54,13 @@ Como administrador, quiero gestionar el acceso al sistema administrativo, para c
 
 ## Modelo relacional
 
-![ diagramaE](img/screen.jpg "diagramaE")
+![ diagramaR](img/screen.jpg "diagramaR")
 
 ## Modelo fisico
 
-![ diagramaM](img/screen1.jpg "diagramaM")
+![ diagramaF](img/screen1.jpg "diagramaF")
+
+## estructura de la BD
+
+![ estructura](img/s.jpg "estructura")
+![ estructura](img/e.jpg "estructura")
